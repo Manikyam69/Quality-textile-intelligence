@@ -35,3 +35,4 @@ Because it has zero external dependencies, running this is incredibly simple:
 ## 🔜 Potential Future Upgrades
 * **Performance Enhancements**: Moving the heavy array iterations into Web Workers so it can process high-res camera feeds without locking the main browser thread.
 * **True ML Integartion**: Using `tensorflow.js` or `onnxruntime-web` to load an actual trained **YOLOv8** model, replacing the current mathematical heuristic classification phase.
+# Quality-textile-intelligence
